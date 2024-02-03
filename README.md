@@ -1,8 +1,6 @@
 # 传送门：革命 简体中文补丁（PortalRevo SC）
 
----
-
-![Portal: Revolution](https://gitlab.com/ALexZerkio/PortalRevo_SC/-/raw/main/content/img/RevoSC_title.png)
+----
 
 ### 介绍
 
