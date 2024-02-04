@@ -1,6 +1,6 @@
 # 传送门：革命 简体中文补丁（PortalRevo SC）
 
-![Github stars](https://img.shields.io/github/stars/ALexZerkio/PortalRevo_SC_Full.svg)
+![Github stars](https://img.shields.io/gitlab/stars/ALexZerkio/PortalRevo_SC_Full.svg)
 
 ### 介绍
 
