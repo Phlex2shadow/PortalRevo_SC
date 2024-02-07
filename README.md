@@ -46,6 +46,30 @@ Bilibili：https://space.bilibili.com/431870933
 
 ![Replace](https://gitlab.com/ALexZerkio/PortalRevo_SC/-/raw/main/content/img/full_replace.png)
 
-5. **安装完成；启动游戏；开始享受。**
+5. **在 Steam - Portal Revolution - 属性，添加启动项**
+
+![Properties](https://gitlab.com/ALexZerkio/PortalRevo_SC/-/raw/main/content/img/s2.png)
+
+![Options](https://gitlab.com/ALexZerkio/PortalRevo_SC/-/raw/main/content/img/s3.png)
+
+6. **安装完成；启动游戏；开始享受。**
 
 ----
+
+### 故障排除
+
+1. **为什么只有字幕汉化了，菜单 UI 没有中文？**
+   **答：忘记添加启动项 / 启动项字符串拼写不正确。**
+
+2. **为什么替换完成后游戏无法启动了？**
+   **答：可能由于您误解了说明中“替换”一词的含义，或您反向替换了游戏文件，又或者您意外删除了游戏文件导致无法启动。请移步至 Steam - Portal Revolution - 属性，并在验证游戏完整性后重试。**
+
+3. **我按照说明做的，为什么不管用？**
+   **答：问题无效，请移步至 Issue 创建议题，详细描述问题并提供截图或视频。**
+
+4. **为什么游戏无法启动，并抛出：**
+   *“This application requires DX11, no vallid device found!”*
+   **答：您的计算机配置过低，不支持 DirectX 11。您可以考虑升级您的显卡。**
+
+
+
