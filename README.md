@@ -6,7 +6,7 @@
 
 #### 传送门：革命 是一个刚刚推出不久的优质传送门社区模组，其剧情优秀、玩法新颖（引入了很多原版废弃的测试机制）等特点立刻吸引了不少传送门系列的新老玩家们。
 
-#### 但美中不足的是其并没有支持中文字幕，毫无疑问这加大了玩家们对理解剧情所需的难度。
+#### 但美中不足的是其官方中文过于不好评价（我等了这么长时间等出来一份垃圾？）。
 
 #### 所以我们花了些时间肝制出了这份包含 UI、字幕译制和贴图汉化等在内的中文补丁。希望能借此填补官方所缺失的中文体验。
 
@@ -46,30 +46,20 @@ Bilibili：https://space.bilibili.com/431870933
 
 ![Replace](https://gitlab.com/ALexZerkio/PortalRevo_SC/-/raw/main/content/img/full_replace.png)
 
-5. **在 Steam - Portal Revolution - 属性，添加启动项**
-
-![Properties](https://gitlab.com/ALexZerkio/PortalRevo_SC/-/raw/main/content/img/s2.png)
-
-![Options](https://gitlab.com/ALexZerkio/PortalRevo_SC/-/raw/main/content/img/s3.png)
-
-6. **安装完成；启动游戏；开始享受。**
+5. **安装完成；启动游戏；开始享受。**
 
 ----
 
 ### 故障排除
 
-1. **为什么只有字幕汉化了，菜单 UI 没有中文？**
-   **答：忘记添加启动项 / 启动项字符串拼写不正确。**
-
-2. **为什么替换完成后游戏无法启动了？**
+1. **为什么替换完成后游戏无法启动了？**
    **答：可能由于您误解了说明中“替换”一词的含义，或您反向替换了游戏文件，又或者您意外删除了游戏文件导致无法启动。请移步至 Steam - Portal Revolution - 属性，并在验证游戏完整性后重试。**
 
-3. **我按照说明做的，为什么不管用？**
+2. **我按照说明做的，为什么不管用？**
    **答：问题无效，请移步至 Issue 创建议题，详细描述问题并提供截图或视频。**
 
-4. **为什么游戏无法启动，并抛出：**
+3. **为什么游戏无法启动，并抛出：**
    *“This application requires DX11, no vallid device found!”*
    **答：您的计算机配置过低，不支持 DirectX 11。您可以考虑升级您的显卡。**
-
 
 
