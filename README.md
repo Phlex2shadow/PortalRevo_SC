@@ -24,7 +24,7 @@
 
 Bilibili：https://space.bilibili.com/431870933
 
-粉丝群[三日七隔]：707093465(QQ)
+粉丝群[IntHell]：728706754(QQ)
 
 ----
 
