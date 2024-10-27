@@ -1,6 +1,10 @@
-# 传送门：革命 简体中文补丁（PortalRevo SC）
+# 传送门：革命 简体中文补丁（Revo SC）
 
 ![Github stars](https://img.shields.io/gitlab/stars/ALexZerkio/PortalRevo_SC_Full.svg)
+
+⚠️警告：介于 AJ 和他的团队已为 Portal: Revolution 推出官方中文，Revo SC 正式结束了她的使命。即 **OUTDATED**。本仓库已转为归档并不再提供更新。
+
+----
 
 ### 介绍
 
